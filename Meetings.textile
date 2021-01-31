@@ -1,12 +1,49 @@
+*Meeting Minutes*
+
+***
+
+*Format*
+*Attendees:*
+*Date:*
+*Discussion:*
+*Tasks (assigned to - priority - EDD):*
+
+***
+
+*Meeting #1* (Text chat - Discord)
+
+*Attendees:* All
+*Date:* Jan 17-30 2021
+*Discussion:*
+
+1 - Discuss the project in general 
+2 - Share time availabilities 
+3 - Decide on the next meeting time
+
+*Tasks (assigned to - priority - EDD):*
+N/A
+
+***
 
 
+*Meeting #2* (Voice chat - Discord)
 
-Meeting #1 (Text chat)
--Discuss the project in general 
--Share time availabilities 
--Decide on the next meeting time
+*Attendees:* All
+*Date:* Jan 30 2021
+*Discussion:*
 
-Meeting #2 (Voice chat)
--Create GitHub repository 
--Describe the project and objectives in readme file 
--Create user stories for three core features
+1 - Create GitHub repository 
+2 - Describe the project and objectives, description and core features in readme file 
+3 - Create user stories for three core features
+4 - Assign sub-groups (front-end and back-end)
+5 - Discuss about frameworks/languages
+6 - Commits (with description and reference to issue number) and pull requests
+
+*Tasks (assigned to - priority - EDD):*
+
+2 - Edit/add to readme file
+5 - Decide back-end language and set up environment (Fatima, Aseel, Waleed, Hakim - *high* - Sprint 1)
+5 - Decide front-end framework (Lucas, Ahmad, Yasser - *medium* - Sprint 1)
+6 - Make commits and pull requests (all - *high* - Sprint 1)
+6 - Review pull requests (all - *high* - Sprint 1)
+Show up to TUT (all - *high* - TUT)
