@@ -41,7 +41,7 @@ N/A
 
 *Tasks (assigned to - priority - EDD):*
 
-2 - Edit/add to readme file
+2 - Edit/add to readme file (all - *high* - Sprint 1)
 5 - Decide back-end language and set up environment (Fatima, Aseel, Waleed, Hakim - *high* - Sprint 1)
 5 - Decide front-end framework (Lucas, Ahmad, Yasser - *medium* - Sprint 1)
 6 - Make commits and pull requests (all - *high* - Sprint 1)
