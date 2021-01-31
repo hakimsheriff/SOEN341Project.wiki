@@ -8,4 +8,5 @@ Meeting #1 (Text chat)
 
 Meeting #2 (Voice chat)
 -Create GitHub repository 
-- 
+-Describe the project and objectives in readme file 
+-Create user stories for three core features
