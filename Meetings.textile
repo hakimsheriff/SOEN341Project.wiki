@@ -1,0 +1,11 @@
+
+
+
+Meeting #1 (Text chat)
+-Discuss the project in general 
+-Share time availabilities 
+-Decide on the next meeting time
+
+Meeting #2 (Voice chat)
+-Create GitHub repository 
+- 
