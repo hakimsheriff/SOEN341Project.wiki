@@ -47,3 +47,23 @@ N/A
 6 - Make commits and pull requests (all - *high* - Sprint 1)
 6 - Review pull requests (all - *high* - Sprint 1)
 Show up to TUT (all - *high* - TUT)
+
+***
+
+*Meeting #3* (Voice chat - Discord)
+
+*Attendees:* All
+*Date:* Feb 6 2021
+*Discussion:*
+
+1 - Splitting tasks between members
+2 - Login method (Facebook API)
+3 - New issues created: 5;6;9;10;11 and assigned groups
+4 - Familiarization with frameworks
+
+*Tasks (assigned to - priority - EDD):*
+Start issue #10 (Lucas, Hakim and Waleed - high - current week) - communicate progress via discord
+Start User Story issue #11 (Ahmad, Fatima and Hakim - medium - current week)
+Start task for issue #9, part of Epic user Story (Aseel, Ahmad and Yasser - high - Sprint 2)
+
+***
