@@ -67,3 +67,20 @@ Start User Story issue #11 (Ahmad, Fatima and Hakim - medium - current week)
 Start task for issue #9, part of Epic user Story (Aseel, Ahmad and Yasser - high - Sprint 2)
 
 ***
+
+*Meeting #4* (Voice chat - Discord)
+
+*Attendees:* All
+*Date:* Feb 13 2021
+*Discussion:*
+
+1 - Splitting smaller tasks between members
+2 - Login method (Facebook API) - secure connection to be solved
+
+*Tasks (assigned to - priority - EDD):*
+Start Task on Sunday to setup layout and URLs (Lucas, Hakim and Waleed - high - current week) 
+Start User Story issue #11 (Ahmad, Fatima and Hakim - medium - current week)
+Start task for issue #9, part of Epic user Story (Aseel, Ahmad and Yasser - high - Sprint 2)
+
+***
+
