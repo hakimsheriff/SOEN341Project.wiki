@@ -84,3 +84,22 @@ Start task for issue #9, part of Epic user Story (Aseel, Ahmad and Yasser - high
 
 ***
 
+*Meeting #5* (Voice chat - Discord)
+
+*Attendees:* All
+*Date:* Feb 20 2021
+*Discussion:*
+
+1 - Travis CI testing 
+2 - Sprint 2 goals
+3 - Clean up the user interface
+4 - Sign up, login and logout procedure implemented
+4 - Choosing Login method to proceed with (SignUp branch merged to main)
+5 - How the database works 
+
+*Tasks (assigned to - priority - EDD):*
+Work on cleaning up user interface Issue #10 (low priority - current week)
+Work on how to access database and upload pictures Issue #9 (high priority - current week)
+Work setting up Travis CI testing (high priority - current week)
+
+***
