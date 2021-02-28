@@ -103,3 +103,23 @@ Work on how to access database and upload pictures Issue #9 (high priority - cur
 Work setting up Travis CI testing (high priority - current week)
 
 ***
+
+*Meeting #6* (Voice chat - Discord)
+
+*Attendees:* All
+*Date:* Feb 27 2021
+*Discussion:*
+1 - Sprint 3 goals
+2 - Potential new features (not core): report, like, search
+3 - Continuous integration testing
+4 - Divide main user stories into new tasks
+5 - Create label for each branch in case problems need to be shown under issues
+
+*Tasks (assigned to - priority - EDD):*
+- Work on issue #26 delete post (medium - week)
+- Work on issue #23 user page (medium - week)
+- Work on issue #28 Readme file update (low- week)
+- Work on issue #30 clean up feed (low- week)
+
+***
+
