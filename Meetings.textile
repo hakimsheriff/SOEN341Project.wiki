@@ -122,4 +122,30 @@ Work setting up Travis CI testing (high priority - current week)
 - Work on issue #30 clean up feed (low- week)
 
 ***
+*Meeting #7 (Chat - Discord)*
 
+*Attendees: All*
+*Date: Mar 11 2021*
+*Discussion:*
+1 – Read me file updated
+2- Discussion on the implementation of the comment feature
+3- Discussion on the implementation of the delete featue
+*Tasks (assigned to – priority – EDD):*
+- Work on issue #26 delete post (medium – week)
+- Work on issue #3 comment on post (high - week)
+
+***
+*Meeting #8 (Chat - Discord)*
+
+*Attendees: All*
+*Date: Mar 18 2021*
+*Discussion:*
+1 - Discussed the implemented delete and comment function
+2- Agreed on the like feature being our next feature
+3- Decided not to implement a notification system (Issue #4)
+4- Discussed issues with the user page
+*Tasks (assigned to – priority – EDD):*
+- Work on issue #2 follow another user (high- today)
+- Work on issue #40 like a post (medium- week)
+- Work on issue #23 user page (medium - week)
+- Work on issue #30 page layout (medium - week)
