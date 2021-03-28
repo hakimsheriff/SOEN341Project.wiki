@@ -149,3 +149,17 @@ Work setting up Travis CI testing (high priority - current week)
 - Work on issue #40 like a post (medium- week)
 - Work on issue #23 user page (medium - week)
 - Work on issue #30 page layout (medium - week)
+
+***
+*Meeting #9 (Chat - Discord)*
+
+*Attendees: All*
+*Date: Mar 27 2021*
+*Discussion:*
+1 - Pull request for user pages
+2 - Discussion about creating final issues for Sprint 4
+*Tasks (assigned to – priority – EDD):*
+- Work on issue #2 and #42 follow another user + follow button (high - Sprint 4)
+- Work on issue #40 like a post (high - Sprint 4)
+- Work on issue #30 page layout (low - Sprint 4)
+- Work on last few requirements of Sprint #4 - Issues #45-46-47 (medium - Sprint 4)
